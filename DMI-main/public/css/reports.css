@@ -1,0 +1,883 @@
+/* Reports Specific Styles */
+
+/* Export Actions */
+.export-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+}
+
+.export-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.625rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+.export-btn svg {
+    width: 1rem;
+    height: 1rem;
+}
+
+.export-btn-pdf {
+    background: #ef4444;
+    color: white;
+}
+
+.export-btn-pdf:hover {
+    background: #dc2626;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+}
+
+.export-btn-csv {
+    background: #10b981;
+    color: white;
+}
+
+.export-btn-csv:hover {
+    background: #059669;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+.export-btn-print {
+    background: #6366f1;
+    color: white;
+}
+
+.export-btn-print:hover {
+    background: #4f46e5;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+/* Stats Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 20px rgba(176, 191, 0, 0.08);
+    border: 1px solid rgba(176, 191, 0, 0.2);
+    padding: 1.25rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    box-shadow: 0 8px 30px rgba(176, 191, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+.stat-icon-wrapper {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.stat-icon-wrapper svg {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+.stat-icon-blue {
+    background: #eff6ff;
+    color: #3b82f6;
+}
+
+.stat-icon-green {
+    background: #f0fdf4;
+    color: #22c55e;
+}
+
+.stat-icon-amber {
+    background: #fffbeb;
+    color: #f59e0b;
+}
+
+.stat-icon-purple {
+    background: #faf5ff;
+    color: #a855f7;
+}
+
+.stat-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.stat-label {
+    font-size: 0.75rem;
+    color: #6b7280;
+    margin-bottom: 0.25rem;
+}
+
+.stat-value {
+    font-size: 1.875rem;
+    font-weight: 700;
+    color: #1f2937;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 0.25rem;
+}
+
+.stat-trend {
+    font-size: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.stat-trend-up {
+    color: #16a34a;
+}
+
+.stat-trend-down {
+    color: #dc2626;
+}
+
+/* Charts Grid */
+.charts-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.chart-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 20px rgba(176, 191, 0, 0.08);
+    border: 1px solid rgba(176, 191, 0, 0.2);
+    padding: 1.25rem;
+    transition: all 0.3s ease;
+}
+
+.chart-card:hover {
+    box-shadow: 0 8px 30px rgba(176, 191, 0, 0.15);
+}
+
+.chart-header {
+    margin-bottom: 1rem;
+}
+
+.chart-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1f2937;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 0.25rem;
+}
+
+.chart-subtitle {
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+.chart-container {
+    position: relative;
+    height: 18.75rem;
+}
+
+.chart-container canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+/* Table Card */
+.table-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 20px rgba(176, 191, 0, 0.08);
+    border: 1px solid rgba(176, 191, 0, 0.2);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.table-card:hover {
+    box-shadow: 0 8px 30px rgba(176, 191, 0, 0.15);
+}
+
+.table-header {
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid rgba(229, 231, 235, 0.5);
+}
+
+.table-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1f2937;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 0.25rem;
+}
+
+.table-subtitle {
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.reports-table {
+    width: 100%;
+    min-width: 56.25rem;
+}
+
+.reports-table thead tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.reports-table th {
+    text-align: left;
+    padding: 0.875rem 1.25rem;
+    font-size: 0.625rem;
+    font-weight: 600;
+    color: #9ca3af;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.reports-table tbody tr {
+    border-bottom: 1px solid #f3f4f6;
+    transition: background-color 0.15s ease;
+}
+
+.reports-table tbody tr:hover {
+    background: rgba(249, 250, 251, 0.7);
+}
+
+.reports-table td {
+    padding: 0.875rem 1.25rem;
+    font-size: 0.875rem;
+    color: #374151;
+}
+
+.rank-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 50%;
+    background: #B0BF00;
+    color: white;
+    font-weight: 600;
+    font-size: 0.75rem;
+}
+
+.rank-badge.top-1 {
+    background: linear-gradient(135deg, #fbbf24, #f59e0b);
+}
+
+.rank-badge.top-2 {
+    background: linear-gradient(135deg, #d1d5db, #9ca3af);
+}
+
+.rank-badge.top-3 {
+    background: linear-gradient(135deg, #f97316, #ea580c);
+}
+
+.asset-name-cell {
+    font-weight: 500;
+    color: #1f2937;
+}
+
+.sku-cell {
+    font-family: 'Courier New', monospace;
+    font-size: 0.75rem;
+    color: #9ca3af;
+}
+
+.category-cell {
+    display: inline-block;
+    font-size: 0.625rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.125rem 0.5rem;
+    border-radius: 0.25rem;
+}
+
+.category-system-unit {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.category-monitor {
+    background: #ccfbf1;
+    color: #0f766e;
+}
+
+.category-keyboard {
+    background: #f3e8ff;
+    color: #7e22ce;
+}
+
+.category-mouse {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.category-headset {
+    background: #fed7aa;
+    color: #c2410c;
+}
+
+.category-webcam {
+    background: #e0e7ff;
+    color: #4338ca;
+}
+
+.category-extra {
+    background: #f3f4f6;
+    color: #4b5563;
+}
+
+.price-cell {
+    font-weight: 500;
+    color: #1f2937;
+}
+
+.value-cell {
+    font-weight: 600;
+    color: #B0BF00;
+}
+
+.status-badge {
+    display: inline-block;
+    font-size: 0.625rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.125rem 0.5rem;
+    border-radius: 0.25rem;
+}
+
+.status-in-stock {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status-low-stock {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.status-out-of-stock {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+/* Toast Notification */
+.toast {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background: white;
+    color: #1f2937;
+    padding: 1rem 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    z-index: 10000;
+    animation: slideIn 0.3s ease-out;
+    max-width: 20rem;
+}
+
+.toast.hidden {
+    display: none;
+}
+
+.toast.error {
+    background: #ef4444;
+    color: white;
+}
+
+.toast.success {
+    background: #B0BF00;
+    color: white;
+}
+
+.toast-content {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.toast-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    flex-shrink: 0;
+}
+
+.toast-message {
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Print Styles */
+@media print {
+    /* Hide non-printable elements */
+    .sidebar,
+    .header,
+    .export-actions,
+    .toast,
+    .background-elements,
+    .hamburger,
+    .quick-logout {
+        display: none !important;
+    }
+
+    /* Reset page layout */
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    @page {
+        size: A4;
+        margin: 1.5cm 1.5cm 2cm 1.5cm;
+    }
+
+    body {
+        background: white !important;
+        margin: 0;
+        padding: 0;
+    }
+
+    .app-container {
+        background: white !important;
+    }
+
+    .main-content {
+        margin-left: 0 !important;
+        padding: 0 !important;
+        max-width: 100% !important;
+    }
+
+    .page-content {
+        padding: 0 !important;
+        background: white !important;
+    }
+
+    /* PDF Header */
+    .page-content::before {
+        content: '';
+        display: block;
+        margin-bottom: 2rem;
+        padding-bottom: 1.5rem;
+        border-bottom: 3px solid #B0BF00;
+        background: url('https://cdn.digitalmindsbpo.com/wp-content/uploads/2022/02/Digital-Minds-BPO-Footer-Logo-768x142.png') no-repeat left center;
+        background-size: 200px auto;
+        min-height: 60px;
+    }
+
+    /* Add report title after header */
+    .stats-grid::before {
+        content: 'INVENTORY MANAGEMENT SYSTEM - COMPREHENSIVE REPORT';
+        display: block;
+        font-size: 18pt;
+        font-weight: 700;
+        color: #1f2937;
+        text-align: center;
+        margin-bottom: 0.5rem;
+        font-family: 'Poppins', sans-serif;
+        letter-spacing: -0.02em;
+    }
+
+    /* Add report metadata */
+    .stats-grid::after {
+        content: 'Report Generated: ' attr(data-generated-date);
+        display: block;
+        font-size: 10pt;
+        color: #6b7280;
+        text-align: center;
+        margin-bottom: 1.5rem;
+        margin-top: -0.5rem;
+    }
+
+    /* Stats Grid for PDF */
+    .stats-grid {
+        display: grid !important;
+        grid-template-columns: repeat(4, 1fr) !important;
+        gap: 1rem !important;
+        margin-bottom: 2rem !important;
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    .stat-card {
+        page-break-inside: avoid;
+        break-inside: avoid;
+        box-shadow: none !important;
+        border: 1.5px solid #e5e7eb !important;
+        border-radius: 8px !important;
+        padding: 1rem !important;
+        background: white !important;
+    }
+
+    .stat-card::before {
+        display: none !important;
+    }
+
+    .stat-icon-wrapper {
+        width: 2.5rem !important;
+        height: 2.5rem !important;
+        border-radius: 6px !important;
+        margin-bottom: 0.5rem !important;
+    }
+
+    .stat-icon-wrapper svg {
+        width: 1.25rem !important;
+        height: 1.25rem !important;
+    }
+
+    .stat-label {
+        font-size: 9pt !important;
+        margin-bottom: 0.5rem !important;
+    }
+
+    .stat-value {
+        font-size: 20pt !important;
+        margin-bottom: 0.25rem !important;
+    }
+
+    .stat-trend {
+        font-size: 8pt !important;
+    }
+
+    /* Charts Grid for PDF */
+    .charts-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 1.5rem !important;
+        margin-bottom: 2rem !important;
+    }
+
+    .chart-card {
+        page-break-inside: avoid;
+        break-inside: avoid;
+        box-shadow: none !important;
+        border: 1.5px solid #e5e7eb !important;
+        border-radius: 8px !important;
+        padding: 1rem !important;
+        background: white !important;
+        min-height: 280px !important;
+    }
+
+    .chart-header {
+        padding-bottom: 0.75rem !important;
+        margin-bottom: 0.75rem !important;
+        border-bottom: 1px solid #e5e7eb !important;
+    }
+
+    .chart-title {
+        font-size: 11pt !important;
+        margin-bottom: 0.25rem !important;
+    }
+
+    .chart-subtitle {
+        font-size: 9pt !important;
+    }
+
+    .chart-container {
+        height: 220px !important;
+    }
+
+    /* Table for PDF */
+    .table-card {
+        page-break-inside: avoid;
+        break-inside: avoid;
+        box-shadow: none !important;
+        border: 1.5px solid #e5e7eb !important;
+        border-radius: 8px !important;
+        padding: 1rem !important;
+        background: white !important;
+        margin-top: 2rem !important;
+    }
+
+    .table-header {
+        padding-bottom: 0.75rem !important;
+        margin-bottom: 0.75rem !important;
+        border-bottom: 1px solid #e5e7eb !important;
+    }
+
+    .table-title {
+        font-size: 12pt !important;
+        margin-bottom: 0.25rem !important;
+    }
+
+    .table-subtitle {
+        font-size: 9pt !important;
+    }
+
+    .reports-table {
+        width: 100% !important;
+        font-size: 9pt !important;
+    }
+
+    .reports-table thead {
+        background: #f9fafb !important;
+    }
+
+    .reports-table th {
+        padding: 0.5rem !important;
+        font-size: 8pt !important;
+        border-bottom: 2px solid #e5e7eb !important;
+    }
+
+    .reports-table td {
+        padding: 0.5rem !important;
+        border-bottom: 1px solid #f3f4f6 !important;
+    }
+
+    .reports-table tbody tr:last-child td {
+        border-bottom: none !important;
+    }
+
+    /* Asset rank badge */
+    .asset-rank {
+        display: inline-block !important;
+        width: 24px !important;
+        height: 24px !important;
+        line-height: 24px !important;
+        text-align: center !important;
+        border-radius: 50% !important;
+        font-weight: 700 !important;
+        font-size: 9pt !important;
+    }
+
+    /* Category badges in table */
+    .category-badge {
+        padding: 0.125rem 0.5rem !important;
+        border-radius: 4px !important;
+        font-size: 7pt !important;
+        font-weight: 600 !important;
+        text-transform: uppercase !important;
+    }
+
+    /* Status badges in table */
+    .asset-status-badge {
+        padding: 0.125rem 0.5rem !important;
+        border-radius: 4px !important;
+        font-size: 7pt !important;
+        font-weight: 600 !important;
+        text-transform: uppercase !important;
+    }
+
+    /* Page footer */
+    .page-content::after {
+        content: 'Digital Minds BPO Services Inc. | Inventory Management System | Page ' counter(page);
+        display: block;
+        margin-top: 2rem;
+        padding-top: 1rem;
+        border-top: 1px solid #e5e7eb;
+        text-align: center;
+        font-size: 8pt;
+        color: #6b7280;
+    }
+
+    /* Force page breaks */
+    .chart-card:nth-child(4),
+    .table-card {
+        page-break-before: always;
+        break-before: always;
+    }
+
+    /* Ensure colors print correctly */
+    .stat-card-blue,
+    .stat-icon-blue {
+        background: #eff6ff !important;
+        color: #1e40af !important;
+    }
+
+    .stat-card-green,
+    .stat-icon-green {
+        background: #f0fdf4 !important;
+        color: #15803d !important;
+    }
+
+    .stat-card-amber,
+    .stat-icon-amber {
+        background: #fffbeb !important;
+        color: #d97706 !important;
+    }
+
+    .stat-card-purple,
+    .stat-icon-purple {
+        background: #faf5ff !important;
+        color: #7c3aed !important;
+    }
+
+    /* Print-specific text rendering */
+    h1, h2, h3, h4, h5, h6 {
+        page-break-after: avoid;
+        break-after: avoid;
+    }
+
+    /* Optimize charts for print */
+    canvas {
+        max-width: 100% !important;
+        height: auto !important;
+    }
+}
+
+/* Responsive Design */
+@media (min-width: 640px) {
+    .charts-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 768px) {
+    .export-actions {
+        justify-content: flex-end;
+    }
+}
+
+@media (min-width: 1024px) {
+    .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .stat-value {
+        font-size: 2rem;
+    }
+}
+
+@media (min-width: 1280px) {
+    .charts-grid {
+        gap: 1.5rem;
+    }
+
+    .chart-card {
+        padding: 1.5rem;
+    }
+}
+
+/* Empty State */
+.empty-chart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 18.75rem;
+    color: #9ca3af;
+}
+
+.empty-chart svg {
+    width: 3rem;
+    height: 3rem;
+    margin-bottom: 1rem;
+}
+
+.empty-chart p {
+    font-size: 0.875rem;
+}
+
+/* Loading State */
+.loading-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 18.75rem;
+}
+
+.loading-spinner {
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 3px solid #e5e7eb;
+    border-top-color: #B0BF00;
+    border-radius: 50%;
+    animation: spin 0.6s linear infinite;
+}
+
+.loading-text {
+    margin-top: 1rem;
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Chart Legend Custom Styles */
+.chart-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+    justify-content: center;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+.legend-color {
+    width: 0.75rem;
+    height: 0.75rem;
+    border-radius: 0.125rem;
+}
+
+/* Stat Card Color Variants */
+.stat-card-blue {
+    border-color: rgba(59, 130, 246, 0.2);
+}
+
+.stat-card-green {
+    border-color: rgba(34, 197, 94, 0.2);
+}
+
+.stat-card-amber {
+    border-color: rgba(245, 158, 11, 0.2);
+}
+
+.stat-card-purple {
+    border-color: rgba(168, 85, 247, 0.2);
+}
